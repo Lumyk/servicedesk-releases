@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>ServiceDesk</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Thu, 10 Dec 2026 00:33:05 +0000</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/Lumyk/servicedesk-releases/releases/download/v1.1.1-24/ServiceDesk-1.1.1-24-arm64.zip" length="25779353" type="application/octet-stream" sparkle:edSignature="HlbN5MzWKt/61QPPnp4i75eaxZzhJbULT0NP79kO/jQS8Y5wQCF/wAaQHTX2nOri3jCkR4nms/l1Exwa/vjWDg=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Fri, 04 Dec 2026 12:10:31 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -15,29 +24,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/Lumyk/servicedesk-releases/releases/download/v1.1.0/ServiceDesk-1.1.0-arm64.zip" length="25448289" type="application/octet-stream" sparkle:edSignature="eml0+UEJW6rBnov50Wo4uEuTSe0blEAh1WuEYJdpKlW0Z6sxv4mfxQqkGzgVwq6Xf+6f0z04cI1JOTEMPh6vDg=="/>
         </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Thu, 26 Nov 2026 22:43:23 +0200</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Lumyk/servicedesk-releases/releases/download/v1.0.1/ServiceDesk-1.0.1-arm64.zip" length="23433309" type="application/octet-stream" sparkle:edSignature="OyWCMqsmaHwf/CNjWZezcewMXc/JYhPqm5qe0vADbGt5QK6k85HpeRObxFh3HCjhu705MNw417GbUgUQnrqeCA=="/>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Mon, 23 Nov 2026 23:49:34 +0200</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Lumyk/servicedesk-releases/releases/download/v1.0.0/ServiceDesk-1.0.0-arm64.zip" length="23275131" type="application/octet-stream" sparkle:edSignature="Bc+B3D6obDn8yIu9axc7sTc0oqDjDGmE8LEQsvMObhntcc7pwyluT6upq+8xSTuwisQ/KvzYFYWVEUQC+lSJCA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: k17U8aqmhEs17EZRu4l4GKK+mPGrz6x1i9FFE+ScqQfmgXvFMbiQ6G1QVxbUiHPVICoorh5DS5Wj/KOJWVU7Cg==
-length: 2688
+edSignature: MlkJDedWn7QknUnLKWEiFhxEIui1zM40EGNVPAtOiWwvpS2gTGChkty0MzzIantqWDxcLNQLcjJYewObLC1qAg==
+length: 1892
 -->
