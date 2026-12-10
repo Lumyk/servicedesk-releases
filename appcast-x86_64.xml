@@ -8,7 +8,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>1.1.2</title>
             <pubDate>Thu, 10 Dec 2026 13:48:11 +0000</pubDate>
-            <sparkle:channel>preview</sparkle:channel>
             <sparkle:version>25</sparkle:version>
             <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
@@ -34,6 +33,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0/hnRmcPo62xQwqEz3Qr9W20ACZaMcLGYIg95VtP19WIk+A5656hHNEmHfkE8/X2sVFD1/C8v6kx9GRCFSwAAw==
-length: 2419
+edSignature: 7NSgZMI87ctv+3RjuVL9QGujVm+/VFxU9jwEQiDWGum1jhsEdR92d1vVU9/42OGYCHivlwotEeByeYySofB0AQ==
+length: 2364
 -->
