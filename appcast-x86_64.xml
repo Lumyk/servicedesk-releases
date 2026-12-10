@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>ServiceDesk</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Thu, 10 Dec 2026 13:48:11 +0000</pubDate>
+            <sparkle:channel>preview</sparkle:channel>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Lumyk/servicedesk-releases/releases/download/v1.1.2-25/ServiceDesk-1.1.2-25-x86_64.zip" length="28067566" type="application/octet-stream" sparkle:edSignature="sXWXA3QEk0mSiimlmTZNXGW8xLbTMu8EHD4NpjVgYiZtxf2XFv5CIFiR4U3ZGjyL0mzOv5S8E5Rbvgl0p96SCA=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Thu, 10 Dec 2026 00:33:44 +0000</pubDate>
             <sparkle:version>24</sparkle:version>
@@ -25,6 +34,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 9l2TiQtR7CTsR5FqLy6/uTdJ6DodigN7Soza4NSxhoGPCz5a6oIk3wFjs2b3Yegdy6HMIqJc9pbAawZ9ngnCBw==
-length: 1736
+edSignature: 0/hnRmcPo62xQwqEz3Qr9W20ACZaMcLGYIg95VtP19WIk+A5656hHNEmHfkE8/X2sVFD1/C8v6kx9GRCFSwAAw==
+length: 2419
 -->
